@@ -2,9 +2,9 @@
   "ticker": "INTC",
   "source": "Yahoo Finance via yfinance",
   "auto_adjust": true,
-  "retrieved_at": "2026-12-01T10:58:25.690744+00:00",
+  "retrieved_at": "2026-12-02T17:34:05.364120+00:00",
   "requested_start": "2020-01-01",
-  "requested_end_exclusive": "2026-12-02",
-  "n": 1737,
+  "requested_end_exclusive": "2026-12-03",
+  "n": 1739,
   "warning": "Retrospectively adjusted prices; vendor revisions possible."
 }
