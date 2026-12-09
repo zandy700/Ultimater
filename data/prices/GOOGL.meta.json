@@ -2,9 +2,9 @@
   "ticker": "GOOGL",
   "source": "Yahoo Finance via yfinance",
   "auto_adjust": true,
-  "retrieved_at": "2026-12-08T07:46:26.418240+00:00",
+  "retrieved_at": "2026-12-09T06:49:19.594377+00:00",
   "requested_start": "2020-01-01",
-  "requested_end_exclusive": "2026-12-09",
-  "n": 1742,
+  "requested_end_exclusive": "2026-12-10",
+  "n": 1743,
   "warning": "Retrospectively adjusted prices; vendor revisions possible."
 }
