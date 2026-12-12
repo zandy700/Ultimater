@@ -2,9 +2,9 @@
   "ticker": "LEN",
   "source": "Yahoo Finance via yfinance",
   "auto_adjust": true,
-  "retrieved_at": "2026-12-11T11:37:18.215240+00:00",
+  "retrieved_at": "2026-12-12T11:53:20.284096+00:00",
   "requested_start": "2020-01-01",
-  "requested_end_exclusive": "2026-12-12",
-  "n": 1745,
+  "requested_end_exclusive": "2026-12-13",
+  "n": 1746,
   "warning": "Retrospectively adjusted prices; vendor revisions possible."
 }
