@@ -2,9 +2,9 @@
   "ticker": "JPM",
   "source": "Yahoo Finance via yfinance",
   "auto_adjust": true,
-  "retrieved_at": "2026-12-13T09:42:26.333575+00:00",
+  "retrieved_at": "2026-12-14T10:01:28.749075+00:00",
   "requested_start": "2020-01-01",
-  "requested_end_exclusive": "2026-12-14",
+  "requested_end_exclusive": "2026-12-15",
   "n": 1746,
   "warning": "Retrospectively adjusted prices; vendor revisions possible."
 }
