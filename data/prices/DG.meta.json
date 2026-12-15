@@ -2,9 +2,9 @@
   "ticker": "DG",
   "source": "Yahoo Finance via yfinance",
   "auto_adjust": true,
-  "retrieved_at": "2026-12-14T10:01:30.003547+00:00",
+  "retrieved_at": "2026-12-15T16:05:09.752578+00:00",
   "requested_start": "2020-01-01",
-  "requested_end_exclusive": "2026-12-15",
-  "n": 1746,
+  "requested_end_exclusive": "2026-12-16",
+  "n": 1748,
   "warning": "Retrospectively adjusted prices; vendor revisions possible."
 }
