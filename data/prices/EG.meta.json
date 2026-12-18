@@ -2,9 +2,9 @@
   "ticker": "EG",
   "source": "Yahoo Finance via yfinance",
   "auto_adjust": true,
-  "retrieved_at": "2026-12-17T02:32:03.032735+00:00",
+  "retrieved_at": "2026-12-18T01:32:44.896829+00:00",
   "requested_start": "2020-01-01",
-  "requested_end_exclusive": "2026-12-18",
+  "requested_end_exclusive": "2026-12-19",
   "n": 1749,
   "warning": "Retrospectively adjusted prices; vendor revisions possible."
 }
