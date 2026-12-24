@@ -2,9 +2,9 @@
   "ticker": "DASH",
   "source": "Yahoo Finance via yfinance",
   "auto_adjust": true,
-  "retrieved_at": "2026-12-23T02:33:03.649517+00:00",
+  "retrieved_at": "2026-12-24T02:43:39.012214+00:00",
   "requested_start": "2020-01-01",
-  "requested_end_exclusive": "2026-12-24",
-  "n": 1515,
+  "requested_end_exclusive": "2026-12-25",
+  "n": 1516,
   "warning": "Retrospectively adjusted prices; vendor revisions possible."
 }
