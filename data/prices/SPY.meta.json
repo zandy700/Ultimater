@@ -2,9 +2,9 @@
   "ticker": "SPY",
   "source": "Yahoo Finance via yfinance",
   "auto_adjust": true,
-  "retrieved_at": "2026-12-28T02:13:30.592207+00:00",
+  "retrieved_at": "2026-12-29T04:15:25.631622+00:00",
   "requested_start": "2020-01-01",
-  "requested_end_exclusive": "2026-12-29",
-  "n": 1755,
+  "requested_end_exclusive": "2026-12-30",
+  "n": 1756,
   "warning": "Retrospectively adjusted prices; vendor revisions possible."
 }
